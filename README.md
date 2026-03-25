@@ -59,7 +59,7 @@ python cli.py --symbol BTCUSDT --side BUY --order-type MARKET --quantity 0.002
 python cli.py --symbol BTCUSDT --side SELL --order-type LIMIT --quantity 0.002 --price 90000
 ```
 
-### Interactive mode (bonus UX)
+### Interactive mode (better UX)
 
 ```bash
 python cli.py --interactive
